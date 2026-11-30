@@ -1,14 +1,28 @@
 { inputs, ... }:
 {
   flake.nixosConfigurations.ares = inputs.nixpkgs.lib.nixosSystem {
-    modules = [ inputs.self.modules.nixos.host_ares ];
-  };
-  flake.modules.nixos.host_ares = {
-    imports = with inputs.self.modules.nixos; [
-      hardware_ares
-      system_ares
+    modules = [
+      {
+        networking = {
+          hostName = "ares";
+          networkmanager.enable = true;
+        };
 
-      user_astraeaf
+        imports = with inputs.self.modules.nixos; [
+          system_base
+          hardware_ares
+
+          user_astraeaf
+
+          window-manager
+          audio
+          powerManagement
+
+          communications
+          terminal
+          septabee_daw
+        ];
+      }
     ];
   };
 }

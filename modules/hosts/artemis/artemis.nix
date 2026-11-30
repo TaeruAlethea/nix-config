@@ -12,8 +12,7 @@
           hardware_artemis # hardware-config.nix
 
           user_astraeaf
-        ]
-        ++ (with inputs.self.modules.nixos; [
+
           system_base
           window-manager
           audio
@@ -24,7 +23,7 @@
           septabee-daw
           gaming
           terminal
-        ]);
+        ];
       }
     ];
   };
