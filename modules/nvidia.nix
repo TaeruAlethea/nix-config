@@ -1,7 +1,7 @@
 { ... }:
 {
   flake.modules.nixos.nvidia =
-    { pkgs, ... }:
+    { lib, pkgs, ... }:
     {
       hardware = {
         graphics = {
@@ -33,6 +33,6 @@
 
       boot.blacklistedKernelModules = [ "nouveau" ];
 
-      nixpkgs.config.cudaSupport = true;
+      nixpkgs.config.cudaSupport = lib.mkDefault true;
     };
 }
