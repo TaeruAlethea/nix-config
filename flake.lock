@@ -640,6 +640,22 @@
         "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
       }
     },
+    "nixpkgs-master": {
+      "locked": {
+        "lastModified": 1796075958,
+        "narHash": "sha256-emlPHrZTGA3z53qnHNRrCGoFhFh+SKBE7cvwPMw4n/U=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "5a6ab0fb11bc8640819bc359f5f90c09c1f79eca",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "master",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs-packages": {
       "locked": {
         "lastModified": 1795249095,
@@ -706,6 +722,7 @@
         "nixos-hardware": "nixos-hardware",
         "nixos-wsl": "nixos-wsl",
         "nixpkgs": "nixpkgs",
+        "nixpkgs-master": "nixpkgs-master",
         "septabee-daw": "septabee-daw",
         "sops-nix": "sops-nix",
         "steel": "steel",

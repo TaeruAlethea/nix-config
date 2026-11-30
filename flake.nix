@@ -61,8 +61,10 @@
     };
     nix-doom-emacs-unstraightened = {
       url = "github:marienz/nix-doom-emacs-unstraightened";
-      inputs.emacs-overlay.follows = "emacs-overlay";
-      inputs.nixpkgs.follows = "nixpkgs";
+      inputs = {
+        emacs-overlay.follows = "emacs-overlay";
+        nixpkgs.follows = "nixpkgs";
+      };
     };
     nix-minecraft = {
       url = "github:Infinidoge/nix-minecraft";
@@ -70,9 +72,11 @@
     };
     nixcord = {
       url = "github:FlameFlag/nixcord";
-      inputs.home-manager.follows = "home-manager";
-      inputs.nixpkgs.follows = "nixpkgs";
-      inputs.treefmt-nix.follows = "treefmt-nix";
+      inputs = {
+        home-manager.follows = "home-manager";
+        nixpkgs.follows = "nixpkgs";
+        treefmt-nix.follows = "treefmt-nix";
+      };
     };
     nixos-hardware = {
       url = "github:NixOS/nixos-hardware/master";
@@ -85,6 +89,9 @@
     nixpkgs = {
       url = "github:nixos/nixpkgs/nixos-unstable";
     };
+    nixpkgs-master = {
+      url = "github:nixos/nixpkgs/master";
+    };
     septabee-daw = {
       url = "github:TaeruAlethea/septabee-flake";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -95,9 +102,11 @@
     };
     steel = {
       url = "github:mattwparas/steel";
-      inputs.nixpkgs.follows = "nixpkgs";
-      inputs.flake-parts.follows = "flake-parts";
-      inputs.treefmt-nix.follows = "treefmt-nix";
+      inputs = {
+        flake-parts.follows = "flake-parts";
+        nixpkgs.follows = "nixpkgs";
+        treefmt-nix.follows = "treefmt-nix";
+      };
     };
     treefmt-nix = {
       url = "github:numtide/treefmt-nix";
