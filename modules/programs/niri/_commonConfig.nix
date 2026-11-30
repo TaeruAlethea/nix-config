@@ -157,6 +157,16 @@ in
       ];
     };
 
+    "Mod+Space" = {
+      repeat = false;
+      hotkey-overlay.title = "Open Default Launcher";
+      action.spawn = [
+        "dms"
+        "ipc"
+        "launcher"
+        "toggle"
+      ];
+    };
     "Mod+Left" = {
       action.focus-column-left = [ ];
     };
