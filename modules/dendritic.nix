@@ -17,4 +17,17 @@
       nixos-wsl.url = "github:nix-community/NixOS-WSL/main";
     };
   };
+
+  perSystem = { system, ... }:{
+    _module.args = {
+      pkgs = import inputs.nixpkgs {
+        inherit system;
+        config.allowUnfree = true;
+      };
+      pkgs-master = import inputs.nixpkgs-master {
+        inherit system;
+        config.allowUnfree = true;
+      };
+    };
+  };
 }
