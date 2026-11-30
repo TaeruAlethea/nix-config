@@ -20,7 +20,7 @@
 
           communications
           terminal
-          septabee_daw
+          septabee-daw
         ];
       }
     ];
