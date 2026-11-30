@@ -99,7 +99,9 @@
         brightnessctl
       ];
 
-      programs.niri.settings = lib.recursiveUpdate (import ./_${osConfig.networking.hostName}.nix) (
+      programs.niri.settings = lib.recursiveUpdate (
+        import ./_${osConfig.networking.hostName}.nix
+      ) (
         import ./_commonConfig.nix
       );
 
