@@ -395,11 +395,11 @@ in
       action.toggle-column-tabbed-display = [ ];
     };
 
-    "Mod+Shift+S" = {
-      action.screenshot = {
-        show-pointer = false;
-      };
-    };
+    # "Mod+Shift+S" = {
+    #   action.screenshot = {
+    #     show-pointer = false;
+    #   };
+    # };
     "Print" = {
       action.screenshot = {
         show-pointer = false;

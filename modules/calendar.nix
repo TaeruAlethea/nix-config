@@ -1,10 +1,8 @@
 { ... }:
 {
   flake.homeModules.calendar =
-    { pkgs, config, ... }:
+    { ... }:
     {
-      # home.packages = with pkgs; [  ];
-
       programs = {
         khal = {
           enable = true;
