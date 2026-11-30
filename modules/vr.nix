@@ -1,10 +1,7 @@
 { ... }:
 {
   flake.modules.nixos.vr =
-    { nixpkgs-master, ... }:
-    let
-      wivrn = nixpkgs-master.wivrn;
-    in
+    { pkgs, ... }:
     {
       services.udev.extraRules = ''
         # Moza sim stuff
@@ -19,7 +16,7 @@
         autoStart = true;
 
         # If you're running this with an nVidia GPU and want to use GPU Encoding (and don't otherwise have CUDA enabled system wide), you need to override the cudaSupport variable.
-        package = (wivrn.override { cudaSupport = true; });
+        package = (pkgs.wivrn.override { cudaSupport = true; });
       };
     };
 
