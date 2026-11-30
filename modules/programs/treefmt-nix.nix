@@ -9,13 +9,13 @@
     inputs.treefmt-nix.flakeModule
   ];
 
-  perSystem = { pkgs, ... }: {
+  perSystem = { ... }: {
     treefmt = {
       # Used to find the project root
       projectRootFile = "flake.nix";
 
       programs = {
-        csharpier = true;
+        csharpier.enable = true;
         jsonfmt.enable = true;
         jsonnet-lint.enable = true;
         nixfmt.enable = true;
