@@ -149,23 +149,17 @@ in
     "Mod+Shift+M" = {
       repeat = false;
       hotkey-overlay.title = "Toggle Dark/Light Mode";
-      action.spawn = [
-        "dms"
-        "ipc"
-        "theme"
-        "toggle"
-      ];
+      action.spawn = [ "dms" "ipc" "theme" "toggle" ];
     };
-
     "Mod+Space" = {
       repeat = false;
       hotkey-overlay.title = "Open Default Launcher";
-      action.spawn = [
-        "dms"
-        "ipc"
-        "launcher"
-        "toggle"
-      ];
+      action.spawn = [ "dms" "ipc" "launcher" "toggle" ];
+    };
+    "Mod+x" = {
+      repeat = false;
+      hotkey-overlay.title = "Open Power menu";
+      action.spawn = [ "dms" "ipc" "powermenu" "toggle" ];
     };
     "Mod+Left" = {
       action.focus-column-left = [ ];
