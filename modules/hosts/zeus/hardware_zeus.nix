@@ -73,6 +73,14 @@
         ];
       };
 
+      fileSystems."/mnt/SSD-2024-03-10B" = {
+        device = "/dev/disk/by-uuid/79428343-1594-4ce5-a7f9-b135142ba754";
+        fsType = "ext4";
+        options = [
+          "x-gvfs-show"
+        ];
+      };
+
       swapDevices = [
         { device = "/dev/disk/by-uuid/ebda0953-a1cd-4237-94f6-24e6f51893c2"; }
       ];
