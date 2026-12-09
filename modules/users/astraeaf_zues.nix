@@ -22,6 +22,7 @@
         kicad-small
         obsidian
         reaper
+        slskd
         vlc
       ];
     };
