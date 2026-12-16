@@ -10,7 +10,7 @@
   { ... }:
   {
     imports = [
-      inputs.duxFiles.homeModules.dux-files
+      inputs.duxFiles.homeModules.default
     ];
 
 		programs.dux-files = {
