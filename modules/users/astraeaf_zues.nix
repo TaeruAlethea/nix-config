@@ -23,6 +23,7 @@
         obsidian
         reaper
         slskd
+        picard
         vlc
       ];
     };
