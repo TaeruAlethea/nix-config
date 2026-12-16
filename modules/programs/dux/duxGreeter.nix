@@ -4,6 +4,7 @@
     duxGreeter = {
       url = "github:duxlabs-dev/dux-greeter";
     };
+	};
 
   flake.modules.nixos.duxGreeter =
 	  { config, ... }:
@@ -23,5 +24,4 @@
 				configHome = "/home/${initial_user}";
 			};
 		};
-  };
 }
