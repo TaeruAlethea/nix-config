@@ -23,7 +23,7 @@
   flake.modules.homeManager.window-manager = {
     imports = with inputs.self.modules.homeManager; [
       niri
-      dankMaterialShell
+      duxShell
       wezterm
     ];
   };

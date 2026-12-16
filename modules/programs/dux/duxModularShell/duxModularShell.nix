@@ -7,9 +7,6 @@
     dms-plugin-registry = {
       url = "github:duxlabs-dev/dux-plugin-registry";
     };
-    duxCalendar = {
-      url = "github:duxlabs-dev/dux-calendar";
-    };
 
     matugen = {
       url = "github:/InioX/Matugen";
@@ -18,7 +15,7 @@
     };
   };
 
-  flake.modules.homeManager.dankMaterialShell =
+  flake.modules.homeManager.duxModularShell =
     {
       pkgs,
       osConfig,
@@ -28,7 +25,6 @@
       imports = [
         inputs.duxModularShell.homeModules.dank-material-shell
         inputs.duxModularShell.homeModules.niri
-        inputs.duxCalendar.homeModules.default
         inputs.dms-plugin-registry.homeModules.dms-plugin-registry
         inputs.matugen.nixosModules.default
       ];
@@ -42,11 +38,6 @@
         adw-gtk3
         kdePackages.qt6ct
       ];
-
-      programs.dank-calendar = {
-        enable = true;
-        systemd.enable = true;
-      };
 
       programs.dank-material-shell = {
         enable = true;
