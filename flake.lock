@@ -268,16 +268,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1797446196,
-        "narHash": "sha256-rrbPRTQYK+qXSOGNAzf56owRDPfG3BvxllaHGaIrHP8=",
+        "lastModified": 1797446083,
+        "narHash": "sha256-I6MWiAA1wyQPPlL3+b1Iw1nb+QmOFkl8apk3jPKRQSY=",
         "owner": "duxlabs-dev",
-        "repo": "dux-calendar",
-        "rev": "d0a9c9cbc8a47da84ba34339d6b7044585597d2b",
+        "repo": "dux-files",
+        "rev": "7cbeb7e5f42c2fffc30556227f0cff22fdf956a9",
         "type": "github"
       },
       "original": {
         "owner": "duxlabs-dev",
-        "repo": "dux-calendar",
+        "repo": "dux-files",
         "type": "github"
       }
     },

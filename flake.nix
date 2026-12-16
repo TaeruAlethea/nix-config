@@ -19,7 +19,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     duxFiles = {
-      url = "github:duxlabs-dev/dux-calendar";
+      url = "github:duxlabs-dev/dux-files";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     duxGreeter = {

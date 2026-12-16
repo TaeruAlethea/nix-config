@@ -2,7 +2,7 @@
 {
   flake-file.inputs = {
     duxFiles = {
-      url = "github:duxlabs-dev/dux-calendar";
+      url = "github:duxlabs-dev/dux-files";
     };
   };
 
@@ -10,7 +10,7 @@
   { ... }:
   {
     imports = [
-      inputs.duxFiles.homeModules.default
+      inputs.duxFiles.homeModules.dux-files
     ];
 
 		programs.dux-files = {
