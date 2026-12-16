@@ -5,7 +5,7 @@
     services.displayManager.sddm.wayland.enable = true;
 
     services.greetd = {
-      enable = true;
+      enable = false;
       settings = rec {
         initial_session = {
           command = "niri-session";
@@ -17,6 +17,7 @@
 
     imports = with inputs.self.modules.nixos; [
       niri
+      duxGreeter
     ];
   };
 
