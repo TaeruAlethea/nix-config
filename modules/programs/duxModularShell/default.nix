@@ -1,23 +1,20 @@
 { inputs, ... }:
 {
   flake-file.inputs = {
-    dankMaterialShell = {
-      url = "github:AvengeMedia/DankMaterialShell";
-      inputs.nixpkgs.follows = "nixpkgs";
+    duxModularShell = {
+      url = "github:duxlabs-dev/dux-shell";
     };
     dms-plugin-registry = {
-      url = "github:AvengeMedia/dms-plugin-registry";
-      inputs.nixpkgs.follows = "nixpkgs";
+      url = "github:duxlabs-dev/dux-plugin-registry";
     };
+    duxCalendar = {
+      url = "github:duxlabs-dev/dux-calendar";
+    };
+
     matugen = {
       url = "github:/InioX/Matugen";
-      inputs.nixpkgs.follows = "nixpkgs";
       # If you need a specific version:
       # ref = "refs/tags/matugen-v0.10.0";
-    };
-    dankCalendar = {
-      url = "github:/AvengeMedia/dankcalendar";
-      inputs.nixpkgs.follows = "nixpkgs";
     };
   };
 
@@ -29,9 +26,9 @@
     }:
     {
       imports = [
-        inputs.dankMaterialShell.homeModules.dank-material-shell
-        inputs.dankMaterialShell.homeModules.niri
-        inputs.dankCalendar.homeModules.default
+        inputs.duxModularShell.homeModules.dank-material-shell
+        inputs.duxModularShell.homeModules.niri
+        inputs.duxCalendar.homeModules.default
         inputs.dms-plugin-registry.homeModules.dms-plugin-registry
         inputs.matugen.nixosModules.default
       ];
