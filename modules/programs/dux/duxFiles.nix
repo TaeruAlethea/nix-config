@@ -7,7 +7,7 @@
   };
 
   flake.modules.homeManager.duxFiles =
-  { ... }:
+  { pkgs, ... }:
   {
     imports = [
       inputs.duxFiles.homeModules.default
@@ -27,8 +27,13 @@
 		  portal = {
 		    enable = true;      # register the dfiles backend with xdg-desktop-portal
 		    preferred = true;   # prefer it for org.freedesktop.impl.portal.FileChooser
-		    desktop = "niri";   # which xdg.portal.config entry gets the preference, "common" by default
-		  };
+      };
 		};
+    
+    home.packages = with pkgs; [
+      bubblewrap
+      ffmpegthumbnailer
+      poppler
+    ];
 	};
 }
