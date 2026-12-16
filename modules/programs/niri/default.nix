@@ -36,11 +36,7 @@
 
       environment.systemPackages = with pkgs; [
         xwayland-satellite
-        nautilus
         image-roll
-        libheif
-        libheif.out # Image Preview in Nautilus
-        ffmpegthumbnailer # Video Preview in Nautilus
 
         gsettings-desktop-schemas
         gsettings-qt
@@ -50,31 +46,15 @@
         mime = {
           enable = true;
           defaultApplications = {
-            "inode/directory" = "nautilus.desktop";
+            "inode/directory" = "dev.duxlabs.files.desktop";
           };
         };
-        # portal = {
-        #   enable = true;
-        #   xdgOpenUsePortal = true;
-        #   config.common.default = [ "gnome" ];
-        #   extraPortals = [
-        #     pkgs.xdg-desktop-portal-gtk
-        #     pkgs.xdg-desktop-portal-gnome
-        #   ];
-        # };
-      };
+       };
 
-      # Needed for Nautilus file Browser
-      environment.pathsToLink = [ "share/thumbnailers" ];
-
-      environment.sessionVariables = {
+       environment.sessionVariables = {
         NIXOS_OZONE_WL = "1";
         SDL_VIDEODRIVER = "wayland";
       };
-
-      # environment.sessionVariables = {
-      # 	DISPLAY = ":0";
-      # };
     };
 
   flake.modules.homeManager.niri =

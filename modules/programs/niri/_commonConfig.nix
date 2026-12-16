@@ -123,6 +123,13 @@ in
         inactive.color = "#7d0d2d";
       };
     }
+    {
+      matches = [
+        { app-id= ''r#"^dev\.duxlabs\.files$"#''; }
+        { title= ''r#"^(Open|Save|Select|Upload|Export|Import)"#''; }
+        ];
+      open-floating = true;
+    }
     # {
     #   matches = [ { app-id = "r#\"^projectM*$\"#"; } ];
     #   is-active = true; 
