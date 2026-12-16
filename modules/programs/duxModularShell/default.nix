@@ -54,7 +54,19 @@
         niri = {
           includes = {
             enable = true;
+            override = true;
             originalFileName = "hm";
+            filesToInclude = [
+              "alttab"
+              "binds-next"             # Always included first; DMS writes this file itself.
+              "binds"
+              "colors"
+              "cursor"
+              "layout"
+              "outputs"
+              "windowrules"
+              "wpblur"
+            ];
           };
           # enableKeybinds = true; # Sets static preset keybinds
           # enableSpawn = true; # Auto-start DMS with niri, if enabled
