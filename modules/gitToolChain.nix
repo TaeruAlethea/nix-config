@@ -1,10 +1,10 @@
-{ pkgs, ... }:
+{ ... }:
 {
   # flake.modules.nixos.gitToolChain = {
   # };
 
   flake.modules.homeManager.gitToolChain =
-    { pkgs, ... }:
+    { ... }:
     {
       programs = {
         bash.enable = true;
