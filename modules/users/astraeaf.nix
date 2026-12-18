@@ -32,15 +32,17 @@ in
         clean.extraArgs = "--keep-since 4d --keep 3";
         flake = "/home/${userName}/nix-config";
       };
-      
+
       home-manager.users."${userName}" = {
-        imports = (with inputs.self.modules.homeManager; [
-          emacs
-          gitToolChain
-          terminal
-        ]) ++ [
-          inputs.self.modules.homeManager."user_${userName}_${config.networking.hostName}"
-        ];
+        imports =
+          (with inputs.self.modules.homeManager; [
+            emacs
+            gitToolChain
+            terminal
+          ])
+          ++ [
+            inputs.self.modules.homeManager."user_${userName}_${config.networking.hostName}"
+          ];
 
         home.packages = with pkgs; [
           fastfetch

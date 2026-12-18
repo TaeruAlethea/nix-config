@@ -4,7 +4,7 @@
     url = "github:epireyn/niri-flake";
     inputs.niri-unstable.follows = "niri-unstable";
   };
-  flake-file.inputs.niri-unstable.url =  "github:niri-wm/niri";
+  flake-file.inputs.niri-unstable.url = "github:niri-wm/niri";
 
   flake.modules.nixos.niri =
     { pkgs, ... }:
@@ -16,7 +16,7 @@
       nixpkgs.overlays = [
         inputs.niri.overlays.niri
       ];
-      
+
       programs.niri.package = pkgs.niri-unstable;
 
       systemd.user.services.niri-flake-polkit.enable = false;
@@ -49,9 +49,9 @@
             "inode/directory" = "dev.duxlabs.files.desktop";
           };
         };
-       };
+      };
 
-       environment.sessionVariables = {
+      environment.sessionVariables = {
         NIXOS_OZONE_WL = "1";
         SDL_VIDEODRIVER = "wayland";
       };
@@ -74,9 +74,7 @@
         brightnessctl
       ];
 
-      programs.niri.settings = lib.recursiveUpdate (
-        import ./_${osConfig.networking.hostName}.nix
-      ) (
+      programs.niri.settings = lib.recursiveUpdate (import ./_${osConfig.networking.hostName}.nix) (
         import ./_commonConfig.nix
       );
 

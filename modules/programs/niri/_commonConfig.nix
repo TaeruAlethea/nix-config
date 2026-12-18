@@ -103,7 +103,7 @@ in
       background-effect.blur = true;
     }
     {
-      matches =[
+      matches = [
         { layer = "top"; }
         { layer = "overlay"; }
       ];
@@ -113,9 +113,9 @@ in
 
   window-rules = [
     {
-      matches = [ {} ];
+      matches = [ { } ];
       background-effect.blur = true;
-     }
+    }
     {
       matches = [ { is-window-cast-target = true; } ];
       focus-ring = {
@@ -125,14 +125,14 @@ in
     }
     {
       matches = [
-        { app-id= ''r#"^dev\.duxlabs\.files$"#''; }
-        { title= ''r#"^(Open|Save|Select|Upload|Export|Import)"#''; }
-        ];
+        { app-id = ''r#"^dev\.duxlabs\.files$"#''; }
+        { title = ''r#"^(Open|Save|Select|Upload|Export|Import)"#''; }
+      ];
       open-floating = true;
     }
     # {
     #   matches = [ { app-id = "r#\"^projectM*$\"#"; } ];
-    #   is-active = true; 
+    #   is-active = true;
     # }
     # {
     #   matches = [ { app-id = "r#\"^mixxx*$\"#"; } ];
@@ -156,17 +156,32 @@ in
     "Mod+Shift+M" = {
       repeat = false;
       hotkey-overlay.title = "Toggle Dark/Light Mode";
-      action.spawn = [ "dms" "ipc" "theme" "toggle" ];
+      action.spawn = [
+        "dms"
+        "ipc"
+        "theme"
+        "toggle"
+      ];
     };
     "Mod+Space" = {
       repeat = false;
       hotkey-overlay.title = "Open Default Launcher";
-      action.spawn = [ "dms" "ipc" "launcher" "toggle" ];
+      action.spawn = [
+        "dms"
+        "ipc"
+        "launcher"
+        "toggle"
+      ];
     };
     "Mod+x" = {
       repeat = false;
       hotkey-overlay.title = "Open Power menu";
-      action.spawn = [ "dms" "ipc" "powermenu" "toggle" ];
+      action.spawn = [
+        "dms"
+        "ipc"
+        "powermenu"
+        "toggle"
+      ];
     };
     "Mod+Left" = {
       action.focus-column-left = [ ];

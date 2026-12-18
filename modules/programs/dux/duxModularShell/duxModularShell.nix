@@ -28,7 +28,7 @@
         inputs.dms-plugin-registry.homeModules.dms-plugin-registry
         inputs.matugen.nixosModules.default
       ];
-      
+
       home.packages = with pkgs; [
         accountsservice
         wl-clipboard
@@ -49,7 +49,7 @@
             originalFileName = "hm";
             filesToInclude = [
               "alttab"
-              "binds-next"             # Always included first; DMS writes this file itself.
+              "binds-next" # Always included first; DMS writes this file itself.
               "binds"
               "colors"
               "cursor"

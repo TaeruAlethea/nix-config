@@ -7,15 +7,15 @@
   };
 
   flake.modules.homeManager.duxCalendar =
-  { ... }:
-  {
-    imports = [
-      inputs.duxCalendar.homeModules.default
-    ];
+    { ... }:
+    {
+      imports = [
+        inputs.duxCalendar.homeModules.default
+      ];
 
-    programs.dank-calendar = {
-      enable = true;
-      systemd.enable = true;
+      programs.dank-calendar = {
+        enable = true;
+        systemd.enable = true;
+      };
     };
-	};
 }

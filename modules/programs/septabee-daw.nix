@@ -4,8 +4,8 @@
     url = "github:TaeruAlethea/septabee-flake";
     inputs.nixpkgs.follows = "nixpkgs";
   };
-	
-  flake.modules.nixos.septabee-daw = 
+
+  flake.modules.nixos.septabee-daw =
     { ... }:
     {
       imports = [ inputs.septabee-daw.nixosModules.default ];

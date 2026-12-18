@@ -13,7 +13,6 @@
         inputs.nixos-hardware.nixosModules.common-pc-laptop-ssd
       ];
 
-
       hardware.enableRedistributableFirmware = lib.mkDefault true;
 
       # Bootloader.

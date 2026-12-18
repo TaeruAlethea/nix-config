@@ -7,7 +7,7 @@
           hostName = "zeus";
           networkmanager.enable = true;
         };
-  
+
         imports = with inputs.self.modules.nixos; [
           system_base
           hardware_zeus

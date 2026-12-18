@@ -29,7 +29,7 @@
 
         r2modman
         melonloader-installer
-        
+
         vintagestory
         xivlauncher
         lutris
