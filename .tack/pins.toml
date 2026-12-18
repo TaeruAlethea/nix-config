@@ -42,7 +42,7 @@ url = "github:nix-community/home-manager"
 url = "github:denful/import-tree"
 
 [inputs.matugen]
-url = "github:/InioX/Matugen"
+url = "github:InioX/Matugen"
 
 [inputs.niri]
 url = "github:epireyn/niri-flake"

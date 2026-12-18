@@ -12,6 +12,7 @@
     "flake-parts": "github:hercules-ci/flake-parts",
     "home-manager": "github:nix-community/home-manager",
     "import-tree": "github:denful/import-tree",
+    "matugen": "github:InioX/Matugen",
     "niri": "github:epireyn/niri-flake",
     "niri-unstable": "github:niri-wm/niri",
     "nix-doom-emacs-unstraightened": "github:marienz/nix-doom-emacs-unstraightened",
@@ -49,9 +50,9 @@
     "type": "github",
     "owner": "duxlabs-dev",
     "repo": "dux-calendar",
-    "rev": "3d9f63a24a8af4d0f8b605eba541ae805c99aa84",
-    "narHash": "sha256-9EtdE3PJWa7HOpvojWFBPVfodsDKRadoaO5qVEbk9xo=",
-    "lastModified": 1797621837,
+    "rev": "62ec7023de1cbff32599b766366b00d318737f57",
+    "narHash": "sha256-Z3ENkaN+Dcu0LVrnu02YYhv+ZZA9iKkl30jd+u+RUAU=",
+    "lastModified": 1797625096,
     "public": true
   },
   "duxFiles": {
@@ -132,6 +133,15 @@
     "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
     "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
     "lastModified": 1788467110,
+    "public": true
+  },
+  "matugen": {
+    "type": "github",
+    "owner": "InioX",
+    "repo": "Matugen",
+    "rev": "6c697b8ca0c6fb4f024131cfbc3079a12b63082e",
+    "narHash": "sha256-LlOv01NDTvSvpb8HgqkQsMgOH3M/D7eQWwXsjH3PKT4=",
+    "lastModified": 1795122966,
     "public": true
   },
   "niri": {
