@@ -1,11 +1,17 @@
 {
-  lib,
+  lib, inputs,
   ...
 }:
 {
   flake.modules.nixos.hardware_zeus =
     { pkgs, config, ... }:
     {
+      
+      imports = with inputs.nixos-hardware.nixosModules; [
+        common-cpu-amd
+        common-cpu-amd-pstate
+      ];
+      
       hardware.enableRedistributableFirmware = lib.mkDefault true;
 
       # needed for Windows to not freak out
