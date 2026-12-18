@@ -3,6 +3,7 @@
   imports = [
     inputs.flake-file.flakeModules.dendritic
     inputs.flake-file.flakeModules.auto-follow
+    inputs.flake-file.flakeModules.tack
     inputs.flake-parts.flakeModules.modules
   ];
 
