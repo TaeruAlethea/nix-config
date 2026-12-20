@@ -26,7 +26,6 @@
 
       programs = {
         gnome-terminal.enable = false;
-        nautilus.enable = false;
       };
       environment.gnome.excludePackages = with pkgs; [
         gnome-console
