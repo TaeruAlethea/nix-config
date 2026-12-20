@@ -35,5 +35,14 @@
         ffmpegthumbnailer
         poppler
       ];
+
+      # xdg = {
+      #   mime = {
+      #     enable = true;
+      #     defaultApplications = {
+      #       "inode/directory" = "dev.duxlabs.files.desktop";
+      #     };
+      #   };
+      # };
     };
 }
