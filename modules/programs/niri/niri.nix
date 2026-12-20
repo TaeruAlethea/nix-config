@@ -28,6 +28,7 @@
         gnome-terminal.enable = false;
       };
       environment.gnome.excludePackages = with pkgs; [
+        gnome-calendar
         gnome-console
         nautilus
       ];
