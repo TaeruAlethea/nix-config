@@ -9,30 +9,29 @@
   flake.modules.nixos.niri =
     { pkgs, ... }:
     {
-      # imports = [
-      #   inputs.niri.nixosModules.niri
-      # ];
-
       nixpkgs.overlays = [
         inputs.niri.overlays.niri
       ];
-
-      programs.niri.package = pkgs.niri-unstable;
 
       systemd.user.services.niri-flake-polkit.enable = false;
 
       programs.niri = {
         enable = true;
+        package = pkgs.niri-unstable;
+        
+        useNautilus = false;
       };
 
-      programs.gnome-terminal.enable = false;
+      services.gnome.core-apps.enable = true;
+
+      programs = {
+        gnome-terminal.enable = false;
+        nautilus.enable = false;
+      };
       environment.gnome.excludePackages = with pkgs; [
         gnome-console
+        nautilus
       ];
-
-      services.gnome = {
-        core-apps.enable = true;
-      };
 
       environment.systemPackages = with pkgs; [
         xwayland-satellite
@@ -41,15 +40,6 @@
         gsettings-desktop-schemas
         gsettings-qt
       ];
-
-      xdg = {
-        mime = {
-          enable = true;
-          defaultApplications = {
-            "inode/directory" = "dev.duxlabs.files.desktop";
-          };
-        };
-      };
 
       environment.sessionVariables = {
         NIXOS_OZONE_WL = "1";
