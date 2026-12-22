@@ -3,7 +3,6 @@
   flake-file.inputs = {
     agenix.url = "github:ryantm/agenix";
     sops-nix.url = "github:Mic92/sops-nix";
-    sops-nix.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   flake.modules.nixos.sops =

@@ -2,7 +2,6 @@
 {
   flake-file.inputs.steel = {
     url = "github:mattwparas/steel";
-    inputs.nixpkgs.follows = "nixpkgs";
   };
 
   flake.modules.homeManager.helix =
