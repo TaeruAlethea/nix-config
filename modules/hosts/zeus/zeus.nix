@@ -20,6 +20,7 @@
           powerManagement
           razer
 
+          aiSlopServer
           communications
           gaming
           septabee-daw

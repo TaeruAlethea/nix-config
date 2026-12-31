@@ -5,13 +5,20 @@
       package = pkgs.llama-cpp.override { cudaSupport = true; };
       openFirewall = true;
       settings = {
-        host = "0.0.0.0";
-        port = "8080";
+        host = "127.0.0.1";
+        port = 8080;
         models-preset = (pkgs.formats.ini { }).generate "models-preset.ini" {
+          "*" = {
+            parallel = 1;
+            ctx-size = 32768;
+          };
           "Qwen4-35B-A3B" = {
-            hf-repo = "ggml-org/Qwen4-35B-A3B-GGUF";
-            hf-file = "mmproj-Qwen4-35B-A3B-Q8_0.gguf";
-            alias = "ggml-org/Qwen4";
+            hf-repo = "unsloth/Qwen4-35B-A3B-GGUF:UD-Q6_K_XL";
+            alias = "unsloth/Qwen4";
+          };
+          "Gemma-4-12B-it" = {
+            hf-repo = "unsloth/gemma-4-12b-it-GGUF:BF16";
+            alias = "unsloth/Gemma-4";
           };
         };
       };
