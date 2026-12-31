@@ -29,6 +29,8 @@
         inherit system;
         config.allowUnfree = true;
       };
+
+      programs.tack.enable = true;
     };
   };
 }
