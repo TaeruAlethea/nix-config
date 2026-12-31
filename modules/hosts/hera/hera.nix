@@ -18,6 +18,7 @@
           minecraftServer
           sshServer
           xmppServer
+          aiSlopServer
         ];
       }
     ];
