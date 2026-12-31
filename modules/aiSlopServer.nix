@@ -13,7 +13,7 @@
             ctx-size = 32768;
           };
           "Qwen4-35B-A3B" = {
-            hf-repo = "unsloth/Qwen4-35B-A3B-GGUF:UD-Q6_K_XL";
+            hf-repo = "unsloth/Qwen4-35B-A3B-GGUF:UD-Q8_K_XL";
             alias = "unsloth/Qwen4";
           };
           "Gemma-4-12B-it" = {
