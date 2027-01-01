@@ -8,6 +8,7 @@
         audio
         elgato
 
+        aiSlopClient
         DjAndStream
         communications
         gaming
